@@ -1,1 +1,1 @@
-Welcome to the Codeslammers wiki!
+Welcome to the Code Slammers wiki!
