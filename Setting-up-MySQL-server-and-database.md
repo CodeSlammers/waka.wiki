@@ -1,12 +1,9 @@
 Most of the times, you'll need to integrate a database with your server. There are many different servers available, but we're going to use MySQL. Here are what you'll need to install:
 
-* MySQL server
-* MySQL Workbench (to configure MySQL databases as well as to run SQL queries directly)
+* XAMPP for PHP 7.* (not the VM version).
 
-After you install the above software, you'll need to create a database for your server. Open MySQL Workbench, select the server, and run the following command:
+After you install the above software, you'll need to run Apache as well as MySQL. Launch XAMPP, and click "Start"  for "Apache" and MySQL (or MariaDB). 
 
-    CREATE DATABASE my_database
+Then go to `http://localhost/phpmyadmin`. (If the URL doesn't work, try `http://localhost:500/ This is your MySQL interface.
 
-This will create a database named `my_database`. (You'll need to reload the "SCHEMAS" section on the left pane of MySQL Workbench to see this database.
-
-Now, you can integrate this database in your project. To do so, modify the `SQLALCHEMY_DATABASE_URI` variable in `/config/dev_config.py` file. 
+Now, add a database for this project, say, named `my_database`. You can integrate this database in your project. by modify the `SQLALCHEMY_DATABASE_URI` variable in `/config/dev_config.py` file. 
