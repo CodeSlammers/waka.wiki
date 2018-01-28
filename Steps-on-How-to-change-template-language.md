@@ -1,7 +1,7 @@
 # Step 1
 Open the Pycharm application 
 
-![alt text](https://imgur.com/a/2Iefe/biraj6116/CoddeSlammers/branch/path/to/img.png)efe/to/img.png)
+![alt text](https://imgur.com/a/2Iefe/biraj6116/CoddeSlammers/branch/path/to/img.png)
 
 # Step 2
  Press Ctrl+shift+A so that the box appears
