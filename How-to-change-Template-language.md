@@ -5,7 +5,7 @@ The perks of changing of Template language will be discussed in the following cl
 # Step 1
 Open the Pycharm application 
 
-![alt text](https://imgur.com/a/2Iefe/to/img.png)
+![alt text](https://imgur.com/a/2Iefe/username/projectname/branch/path/to/img.png)efe/to/img.png)
 
 # Step 2
  Press Ctrl+shift+A so that the box appears
