@@ -3,6 +3,8 @@ Open the Pycharm application
 
 ![alt text](https://imgur.com/GFpSU51/biraj6116/CoddeSlammers/branch/path/to/img.png)
 
+![](https://imgur.com/GFpSU51)
+
 # Step 2
  Press Ctrl+shift+A so that the box appears
 
