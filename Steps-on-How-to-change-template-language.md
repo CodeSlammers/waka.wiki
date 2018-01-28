@@ -3,6 +3,7 @@ Open the Pycharm application
 
  ![](https://github.com/github/CodeSlammers/waka/wiki/images/professortocat.png)
  ![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
+![](![](https://imgur.com/GFpSU51g))
 # Step 2
  Press Ctrl+shift+A so that the box appears
 
