@@ -1,10 +1,8 @@
 # Step 1
 Open the Pycharm application 
 
-![alt text](https://imgur.com/GFpSU51/biraj6116/CoddeSlammers/branch/path/to/img.png)
-
-![](https://imgur.com/GFpSU51)
-
+ ![](https://github.com/github/CodeSlammers/waka/wiki/images/professortocat.png)
+ ![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
 # Step 2
  Press Ctrl+shift+A so that the box appears
 
