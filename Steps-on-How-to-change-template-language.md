@@ -2,7 +2,7 @@
 Open the Pycharm application 
 
  ![](https://github.com/github/CodeSlammers/waka/wiki/images/professortocat.png)
- ![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
+ 
   
 
 
