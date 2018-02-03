@@ -5,9 +5,10 @@ Open the Pycharm application
  ![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
   
 
-![]((https://imgur.com/GFpSU51g))
+
 # Step 2
  Press Ctrl+shift+A so that the box appears
+![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
 
 # Step 3
 Type "Python Template Langauge" and press the preference option. 
