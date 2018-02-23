@@ -61,6 +61,7 @@ We'll now configure MySQL for use in our project. Run the following command:
 ```bash
 mysql_secure_installation
 ```
+>If `mysql_secure_installation` is giving you trouble, you might want to follow [this page](Fixing-%60mysql_secure_installation%60-error).
 
 ## Install necessary packages
 We'll begin by updating all the package information in the system. Do this by running:
