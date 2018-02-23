@@ -34,3 +34,56 @@ A droplet is (usually) a Linux machine. To run your website, there needs to be w
 Now you might want to give a proper hostname, but this will not matter too much.
 
 Finally, you may press the "CREATE" green button! Your web server will be ready in minutes!
+
+> Note that you're being charged hourly for your droplet. Even if you forget about this site in a year, DigitalOcean won't forget to suck money out of your credit card. You can prevent it from doing so by destroying the droplet anytime.
+
+## SSH'ing into the server
+After your droplet is ready, you will need to access it, and run the tools required for our Python web server. 
+
+We'll need to gain "root access" to the server (This is like gaining administrator privileges in Windows). Do do that, you'll need to note the IP address of your newly created droplet. The IP and other server information is visible on [this page](https://cloud.digitalocean.com/droplets).
+
+To gain root access, run the following script in Git Bash.
+    ssh root@<ip_address>
+
+If it prompts you with something like "The authenticity of host <ip_address> can not be established", just type `yes` in `bash`. Then your prompt will change to something else like this:
+
+<img src="https://i.imgur.com/LuQsBrG.png" width="60%" />
+
+Notice the pound sign (`#`) at the end of the line. It means you are logged in `root`, aka, God. You can do whatever you want to the server now. 
+
+More reading on [root access](http://www.linfo.org/root.html).
+
+## Taking care of things
+First, we'll need to change the password. Run `passwd`, and it will ask you for a new UNIX password (twice). You'll need to remember this password for the next step.
+
+## Creating a MySQL database
+We'll now configure MySQL for use in our project. Run the following command:
+```bash
+mysql_secure_installation
+```
+
+## Install necessary packages
+We'll begin by updating all the package information in the system. Do this by running:
+```bash
+sudo apt-get update
+```
+
+And we'll now install necessary packages:
+```bash
+sudo apt-get install python3-pip -y
+sudo apt-get install libmysqlclient-dev -y
+```
+
+## Setup project
+1. Now, we're going to clone the project repository. To do so, run the following command:
+```bash
+git clone <your_respository_url>.git --depth=1 my_project
+```
+>Note: `git` comes preinstalled on almost all Linux distros. That's because everyone loves `git`. That removes the hassle of downloading git scm or any other stuff in Linux systems.
+
+2. Get inside our newly-cloned repository directory using `cd my_project`.
+3. Install the requirements. To do so, run the following:
+```bash
+python3 -m pip install -r requirements.txt
+```
+>Note: We're going to be typing `python3` instead of `python`. This is because the default version of Python in Ubuntu is 2.7, but our code only runs on Python versions >3.
