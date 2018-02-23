@@ -1,1 +1,1 @@
-Code Slammers, 2018.
+Code Slammers, 2018. Program run by Damodar Dahal <damodar.dahal@selu.edu>. All contents provided under the MIT License.
